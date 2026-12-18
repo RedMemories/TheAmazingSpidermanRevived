@@ -36,11 +36,13 @@ You can also play with a controller. Connect a gamepad (Bluetooth or USB) or use
 
 ## Install
 
-1. Download the APK from **Releases**
+1. Download `SpiderManRevived.apk` from **Releases**
 2. Install it
 3. Open it. The first launch takes a little while to unpack the game, after that it starts right away
 
 No PC, no extra downloads, no account.
+
+If Android says the package is invalid or the game files can't be prepared, the download probably stopped halfway: the APK is about 730 MB, so download it again (a download manager that can resume helps on slow connections). Each release lists the SHA-256 of its files, so you can check that yours is complete.
 
 ## Settings
 
@@ -52,13 +54,16 @@ If the game is slow or your phone gets hot, long-press the app icon and tap **Se
 - turn off the post-processing effects (bloom, color grading, motion blur)
 - switch between the iOS colors and the original Android ones
 - reduce the traffic and the people in the streets, which is lighter on the CPU
-- cheats: unlimited Spiders and unlimited Skill Points (off by default)
+- play in 16:9 with black bars at the sides instead of full screen
+- cheats: unlimited Spiders, unlimited Skill Points and god mode (off by default)
 
 Saving restarts the game, your progress is kept.
 
 ## Updating and saves
 
-To update, install the new APK over the old one: don't uninstall first, uninstalling deletes your saves. From 1.8 on, if you do uninstall, Android asks whether to keep the app data: say yes to keep your progress.
+To update, install the new APK over the old one: don't uninstall first, uninstalling deletes your saves. If you already have 1.6 or newer installed, you can download the small `SpiderManRevived-update.apk` (about 20 MB) instead of the full one: it reuses the game files that are already on your phone. From 1.8 on, if you do uninstall, Android asks whether to keep the app data: say yes to keep your progress.
+
+Photos you take with the in-game camera go to your gallery, in Pictures/Spider-Man.
 
 Saves from other versions of the game (the original Gameloft app or other repacks) can't be imported: Android keeps every app's saves in a private folder that other apps can't read without root.
 
